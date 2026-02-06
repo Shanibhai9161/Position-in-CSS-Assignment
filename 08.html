@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modal</title>
+    <style>
+      body {
+        background-color: #758283;
+        font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+      }
+      .modal{
+        background-color: #fff;
+        width: 700px;
+        border: 0;
+        border-radius: 5px;
+        margin: auto;
+        padding: 10px;
+        position: absolute;
+        top: 10px;
+        left: 20%;
+        z-index: 2;
+        
+      }
+      h3 {
+        text-align: center;
+        font-size: 25px;
+      }
+      .input-01 {
+        width: 99%;
+        height: 40px;
+        margin-bottom: 20px;
+        border: 1px solid black;
+        border-top: none;
+        border-left: none;
+        border-right: none;
+      }
+
+      .input-02 {
+        width: 49%;
+        height: 40px;
+        margin-bottom: 20px;
+        border: 1px solid black;
+        border-top: none;
+        border-left: none;
+        border-right: none;
+      }
+
+      .input-03 {
+        width: 99%;
+        margin-bottom: 20px;
+        border: 1px solid black;
+        border-top: none;
+        border-left: none;
+        border-right: none;
+      }
+
+      button {
+        padding: 10px 25px;
+        border: 0;
+        border-radius: 4px;
+        background-color: #5a4bda;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="webpage">
+      <h1>Full Stack web development</h1>
+      <p>
+      Full Stack Web Development is an advanced course designed to equip students with the skills and knowledge required to become proficient full stack web developers. This course builds upon the fundamentals of web development and delves deeper into both front-end and back-end technologies, providing students with a comprehensive understanding of the entire web development process. Throughout the course, students will learn how to create dynamic and responsive web applications using modern frameworks and tools, as well as best practices for deployment and maintenance. By the end of the course, students will have the confidence and expertise to build complex web applications from scratch and contribute effectively to any web development project. 
+ 
+      </p>
+      <h2>Course Details</h2>
+      <p>
+        The course is designed to equip students with the skills and knowledge required to become proficient full stack web developers. It covers a wide range of topics, including front-end development, back-end development, databases, and deployment. The curriculum is structured to provide hands-on experience through projects and assignments, allowing students to build a strong portfolio by the end of the course. Students will learn popular technologies such as HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB. The course also emphasizes best practices in web development, including responsive design, version control with Git, and collaboration through platforms like GitHub. By the end of the course, students will have the skills to create dynamic and responsive web applications from scratch.   
+        The course is designed to equip students with the skills and knowledge required to become proficient full stack web developers. It covers a wide range of topics, including front-end development, back-end development, databases, and deployment. The curriculum is structured to provide hands-on experience through projects and assignments, allowing students to build a strong portfolio by the end of the course. Students will learn popular technologies such as HTML, CSS, JavaScript, React, Node.js, Express, and MongoDB. The course also emphasizes best practices in web development, including responsive design, version control with Git, and collaboration through platforms like GitHub. By the end of the course, students will have the skills to create dynamic and responsive web applications from scratch. 
+      </p>
+    </section>
+    <section class="modal">
+      <h3>Want A Free Consultation?</h3>
+      <hr />
+      <div><input type="text" class="input-01" placeholder="Full Name" /></div>
+      <input type="email" class="input-02" placeholder="Email" />
+      <input type="number" class="input-02" placeholder="Contact Number" />
+      <div>
+        <textarea
+          class="input-03"
+          cols="30"
+          rows="10"
+          placeholder="Message"
+        ></textarea>
+      </div>
+      <button>Send Message</button>
+    </section>
+  </body>
+</html>

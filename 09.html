@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Custom Dropdown</title>
+ <style>
+    body{
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    }
+    .dropdown {
+        display: inline-block;
+        position: relative;
+        margin-top: 100px;
+    }
+    .dropdown-btn {
+        padding: 12px 25px;
+        background: #fc5b5b;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .dropdown-btn:hover {
+        background: #f53535;
+    }
+    .dropdown-menu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background: #d8b3b3;
+        width: 270px;
+        display: none;
+        max-height: 200px;
+        border-radius: 5px;
+        overflow-y: scroll;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    }
+    .dropdown:hover .dropdown-menu {
+        display: block;
+    }
+    .item {
+       
+       padding: 10px 15px;
+    background: #bed2e9;
+    color: #000000;
+    text-decoration: none;
+    text-align: left;
+    font-size: 14px;
+    cursor: pointer;
+    }
+    .item:hover {
+        background: #f77e7e;
+        color: #fff;
+    }
+
+ </style>
+</head>
+<body>
+
+<div class="dropdown">
+    <span class="dropdown-btn">Hover to show the dropdown</span>
+
+    <div class="dropdown-menu">
+        <div class="item">HTML</div>
+        <div class="item">CSS</div>
+        <div class="item">JavaScript</div>
+        <div class="item">React</div>
+        <div class="item">Node</div>
+        <div class="item">MongoDB</div>
+        <div class="item">Express</div>
+        <div class="item">Firebase</div>
+    </div>
+</div>
+
+</body>
+</html>

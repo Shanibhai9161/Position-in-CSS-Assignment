@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover Picture</title>
+    <style>
+       body{
+        background-color: rgb(236, 203, 203);
+        color: white;
+        text-align: center;
+        font-family: Arial, sans-serif;
+        position: relative;
+        text-align: center;
+       
+      
+       }
+       .card {
+        position: absolute;
+        width: 200px;
+        height: 300;
+        background-color: #62fa3c;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        margin: 10px;
+        padding: 10px;
+        border: 2px solid black;
+        text-align: center;
+        
+      }
+      .card:hover{
+        z-index: 2;
+      }
+      .card2 {
+        margin-top: 80px;
+        background-color: #0edee6;
+        margin-left: 40px;
+      }
+
+      .card3 {
+        position: absolute;
+        margin-top: 150px;
+        background-color: #f72eaa;
+        margin-left: 70px;
+      }
+         img {
+        width: 150px;
+        height: 200px;
+        background-color: #ee2b2b;
+      }
+    </style>
+</head>
+<body>
+  <h1>Hover Picture Example</h1>
+  <div class="card card1">
+    <h3>Card 1</h3>
+    <img src="./Assets/images (1).jfif" alt="">
+  </div>
+    <div class="card card2">
+        <h3>Card 2</h3>
+        <img src="./Assets/images (2).jfif" alt="">
+    </div>
+    <div class="card card3">
+        <h3>Card 3</h3>
+        <img src="./Assets/images (3).jfif" alt="">
+</body>
+</html>
